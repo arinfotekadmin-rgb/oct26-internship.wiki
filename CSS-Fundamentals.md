@@ -1,12 +1,4 @@
-# AR INFOTEK --- CSS Fundamentals
-
-## Beginner Student Manual \| Windows 11 \| One-Week Web Application Development Internship
-
-**Audience:** Complete beginners\
-**Prerequisites:** Basic computer skills and HTML fundamentals\
-**Tools:** Windows 11, Visual Studio Code, and a web browser\
-**Practice project:** A responsive AR INFOTEK internship landing page\
-**Brand colours:** Blue `#1e5aa8`, orange `#ff891c`, dark navy `#0b1324`
+# CSS Fundamentals
 
 ## Learning outcomes
 
