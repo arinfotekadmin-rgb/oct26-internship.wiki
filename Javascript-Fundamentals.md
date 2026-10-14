@@ -1,5 +1,4 @@
 # JavaScript Fundamentals
-## Beginner Documentation | Windows 11 + VS Code + Browser
 
 ---
 
