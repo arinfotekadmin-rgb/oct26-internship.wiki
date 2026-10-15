@@ -1,5 +1,3 @@
-# PostgreSQL Fundamentals
-
 ## Learning Outcomes
 
 By the end of this guide, you should be able to:
