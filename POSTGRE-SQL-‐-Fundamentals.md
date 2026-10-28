@@ -899,7 +899,15 @@ An API route could then query the database with parameterised SQL. The frontend 
 
 For a hosted PostgreSQL service such as Neon, use the connection string from the provider dashboard and configure it as a server-side environment variable in the deployment platform. Never paste the connection string into a public React component or commit it to source control.
 
+
 ---
+
+# 20a. Export PostgreSQL DB
+---
+
+```sql
+pg_dump -U postgres -h localhost -p 1904 -d attendease --format=plain --no-owner --no-acl -f "c:\internship\db_backup.sql"
+```
 
 # 21. Practice Exercises
 
